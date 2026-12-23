@@ -1,0 +1,19 @@
+{
+  "name": "mall-swarm-auth",
+  "system": "mall-swarm",
+  "role": "SERVICE",
+  "description": "认证授权服务：基于 Sa-Token 的登录认证与 Token 签发校验。",
+  "techStack": "Java 17 / Spring Boot 3.5.14 / Spring Cloud Alibaba / Sa-Token / Nacos",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall-swarm-common"
+  ],
+  "modules": [
+    "mall-auth"
+  ],
+  "language": "Java",
+  "port": 8401
+}
